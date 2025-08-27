@@ -1,5 +1,6 @@
 # My-old-project
 Building AI course project
+I want AI to solve my problems by helping me code and other things
 
 
 <!-- This is the markdown template for the final project of the Building AI course, 
